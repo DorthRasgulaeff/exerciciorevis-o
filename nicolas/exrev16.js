@@ -1,0 +1,1 @@
+//criar um programa com uma condicional composta para verificar a temperatura entre "frio", "agradável" ou "quente"

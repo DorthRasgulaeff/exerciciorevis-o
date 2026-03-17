@@ -1,0 +1,1 @@
+//criar um programa para verificar se uma nota maior ou igual a 60 representa "Aprovado" ou "Reprovado", usando operador ternário
